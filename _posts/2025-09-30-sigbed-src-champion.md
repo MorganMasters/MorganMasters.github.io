@@ -30,4 +30,4 @@ Headline numbers from the entry:
 
 Prefer a file? [Download the slides as PDF](/files/sigbed-src-2025-slides.pdf) or read the [extended abstract](/files/sigbed-src-2025-abstract.pdf).
 
-The work is also written up in the preprint [*BirdsEye: Enabling Rapid Supervised Image Dataset Creation for Geospatial-AI*](/publications/), with co-authors Adam Korycki, T. Luca Altaffer, Nick Kuipers, Nick Bender, Colleen Josephson, and Steve McGuire.
+The full work has since been published in *Remote Sensing* as [*Human-in-the-Loop Geospatial Annotation for Rapid Dataset Construction in Field-Deployed UAV Systems*](/publication/2026-09-24-birdseye), with co-authors Adam Korycki, Nikolaas Bender, T. Luca Altaffer, Nick Kuipers, Colleen Josephson, and Steve McGuire.

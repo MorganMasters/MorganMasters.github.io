@@ -22,7 +22,7 @@ Headline numbers from the entry:
 ## The slides
 
 <div style="position: relative; width: 100%; padding-bottom: 60%; height: 0; overflow: hidden; margin-bottom: 1em;">
-  <iframe src="https://docs.google.com/presentation/d/12_5zbJ_F6wE7Bu6KI0W8MskZdz6UGrZBm8sfd4j3KCY/embed?start=false&loop=false&delayms=60000"
+  <iframe src="https://docs.google.com/presentation/d/14RKAqX3RJWopGgHj1YuQ2HZUaSAHOMbr1Yag4FEPbvg/embed?start=false&loop=false&delayms=60000"
           style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
           frameborder="0" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"
           title="BirdsEye — ACM SIGBED SRC 2025 slides"></iframe>

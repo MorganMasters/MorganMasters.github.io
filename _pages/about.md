@@ -28,7 +28,8 @@ combinatorial optimization — traveling-salesman and next-best-view planning:
 + Choosing the set of views that best trains novel view synthesis methods.
 
 That work ships as **BirdsEye**, a low-cost UAV and RTK geoannotation pipeline
-that replaces manual image labeling with ground-based geotagging. It won the
+that replaces manual image labeling with ground-based geotagging, published in
+[*Remote Sensing*](/publication/2026-09-24-birdseye). It won the
 [ACM SIGBED Student Research Competition at ESWEEK 2025](/posts/2025/09/sigbed-src-champion/)
 and reached the [finals of the Farm Robotics Challenge & Academy 2026](/posts/2026/08/frc-2026-finalist/).
 
